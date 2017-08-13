@@ -81,3 +81,6 @@ master-plan master.plan -o output.png -w 2000 -c
 ```
 
 [[https://github.com/rodrigosetti/master-plan/blob/master/examples/example1.png|alt=example 1 output]]
+
+Please note that master-plan automatically prioritize the projects and sub-projects in the optimum order to minimize expected cost: from top to down.
+
