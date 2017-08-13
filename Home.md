@@ -93,5 +93,8 @@ master-plan master.plan -o output.png -w 2000 -c
 [[[https://github.com/rodrigosetti/master-plan/blob/master/examples/example1.png|alt=example 1 output]]
 ](https://github.com/rodrigosetti/master-plan/blob/master/examples/example1.png)
 
-Please note that master-plan automatically prioritize the projects and sub-projects in the optimum order to minimize expected cost: from top to down.
+Please note that:
+
+ * The costs, trusts and progress are inferred to top level projects.
+ * The projects and sub-projects are automatically prioritized the optimum order to minimize expected cost: from top to down.
 
