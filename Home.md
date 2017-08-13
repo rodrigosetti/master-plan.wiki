@@ -80,3 +80,4 @@ title(approvalProcess) = "approval process";
 master-plan master.plan -o output.png -w 2000 -c
 ```
 
+[[https://github.com/rodrigosetti/master-plan/blob/master/examples/example1.png|alt=example 1 output]]
