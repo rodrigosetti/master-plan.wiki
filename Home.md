@@ -1,3 +1,11 @@
+## What
+
+master-plan is a language (similar to C) to describe declaratively the execution structure of a generic project.
+
+To describe this execution structure, the language models an algebra of projects with operators that combine sub-projects into higher level projects, building a dependency tree, via three ways: sums (alternatives, or), sequences (all, in order), and products (all, any order).
+
+The language also allows annotating projects with metadata such as title, description, owner, _etc._. Also estimates such as "trust" (complement of risk), and "cost" (effort or time). master-plan is able to sort projects by priority such that if executed (in the proposed order) it will minimize the expected cost.
+
 ## Why?
 
 Because the entire project description is encoded in a single, readable, file, we have the following advantages:
@@ -6,6 +14,19 @@ Because the entire project description is encoded in a single, readable, file, w
  * **Versioned**: keep in version control and you get the history of the project's evolution.
  * **Hacker friendly**: programmers can edit the file to update progress and refine planning anytime.
  * **Best practice for Software project management**: we like to keep our configurations in the same repository, but never the management of the project itself - why not?
+
+That said, there are a few things that I think master-plan is not ideal (yet) for bugs tracking.
+
+## Use cases
+
+I expect the following workflows to emerge when using this software:
+
+ * The team edits a plan together and defines higher level project structure.
+ * Team members may work in smaller groups, or individually, to refine projects into sub-projects (planning).
+ * Groups may add or update estimates of cost and trust once they learn more information.
+ * Team member look at the updated graph to decide what is the next priority to be executed.
+ * Team members may update status and ownership when they work on projects.
+ * When projects gets too large, groups may render graphs for sub-projects they are responsible and ignore the larger scope.
 
 ## Examples
 
